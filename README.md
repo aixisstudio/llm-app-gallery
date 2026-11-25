@@ -55,7 +55,7 @@ A gallery of **complete, runnable LLM applications** — not snippets, full repo
 | `anthropic-cookbook` | Claude-specific patterns |
 
 ---
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Snitch](https://github.com/aixisstudio/Snitch), the open-source application firewall.
+Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
 
 ## License
 
