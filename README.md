@@ -1,62 +1,77 @@
-# Llm App Gallery
+**English** | [Francais](README.fr.md) | [Espanol](README.es.md) | [Chinese](README.zh-CN.md) | [Japanese](README.ja.md) | [Russian](README.ru.md)
 
-**English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+# LLM App Gallery
 
-Real LLM apps you can clone & run — RAG chats, agents, workflows, demos
+Open-source applications you can actually run, grouped by what they do, with maturity notes. Activity changes - **check each repo's recent commits and issues before depending on it**.
 
-## 🖼️ What this is
+How to read maturity: **Established** (large user base, regular releases), **Active** (maintained, younger), **Watch** (verify status first).
 
-A gallery of **complete, runnable LLM applications** — not snippets, full repos with architecture you can study, clone and adapt. The fastest way to learn LLM engineering is reading real apps.
+## Chat interfaces for local and hosted models
 
-## 💬 Chat & RAG apps
+| App | What it is | Stack notes | Maturity |
+|-----|-----------|-------------|----------|
+| Open WebUI | self-hosted chat UI for Ollama and OpenAI-compatible APIs, RAG, users | Python/Svelte, Docker | Established |
+| LibreChat | multi-provider chat with agents and plugins | Node, MongoDB | Established |
+| LobeChat | polished chat UI with plugins and TTS | Next.js | Established |
+| Jan | desktop app that runs models offline | desktop, llama.cpp | Active |
+| GPT4All | desktop local chat, document chat | desktop | Established |
+| Chatbox | simple cross-platform client for many APIs | Electron | Active |
 
-| App | Stack | Teaches |
-|---|---|---|
-| Local ChatGPT clone | Next.js + OpenAI | Streaming UI, chat state |
-| Chat-with-PDF | LangChain + Chroma | Chunking, retrieval, citations |
-| Multi-doc RAG | LlamaIndex + Qdrant | Hybrid retrieval, reranking |
-| SQL chat | OpenAI + DuckDB | Text-to-SQL, schema grounding |
-| Support bot | FastAPI + Claude | Tool use, escalation flows |
+## Chat with your documents
 
-## 🤖 Agent apps
+| App | What it is | Maturity |
+|-----|-----------|----------|
+| AnythingLLM | all-in-one document chat, workspaces, agents | Established |
+| PrivateGPT | private document QA, local-first | Established |
+| RAGFlow | deep document understanding RAG engine | Active |
+| Khoj | personal AI assistant over your notes | Active |
 
-| App | Stack | Teaches |
-|---|---|---|
-| Research agent | LangGraph + search | Plan-act-reflect loops |
-| Data analyst agent | OpenAI + pandas | Code interpreter patterns |
-| Browser agent | Playwright + vision | Computer-use, screenshots |
-| SWE agent | Claude + git tools | Issue → PR automation |
-| Email triage agent | MCP + rules | Inbox automation |
+## Workflow and agent builders
 
-## 🎨 Generative apps
+| App | What it is | Maturity |
+|-----|-----------|----------|
+| Dify | visual LLM app builder with RAG and agents | Established |
+| Langflow | visual builder for agent and RAG flows | Established |
+| Flowise | drag-and-drop LLM flows | **Watch**: the original repo is archived after an acquisition, verify the maintained path |
+| n8n | workflow automation with AI nodes (source-available license) | Established |
 
-| App | Stack | Teaches |
-|---|---|---|
-| Image studio | Flux + ComfyUI API | Prompt pipelines |
-| Podcast gen | TTS + script LLM | Multi-model chaining |
-| Slide generator | PPTX + LLM | Structured generation |
-| Meme bot | Diffusion + captioning | Fun + engagement loops |
+## Coding assistants
 
-## 🏗️ Architecture patterns worth stealing
+| App | What it is | Maturity |
+|-----|-----------|----------|
+| Continue | open-source assistant for VS Code and JetBrains | Established |
+| Aider | terminal pair programmer that edits your repo with git commits | Established |
+| Cline | autonomous coding agent in the editor | Active |
+| OpenHands | open agent platform for software tasks | Active |
 
-1. **Streaming SSE** — every modern chat UI does it the same way
-2. **Tool loop** — `while tool_calls: execute → append → recall` — the universal agent skeleton
-3. **Structured output** — JSON schema mode > prompt-parsing, always
-4. **Eval harness** — apps that ship have a `evals/` folder; copy that habit
-5. **Cost guardrails** — token budgeting middleware before any prod launch
+## Search and research
 
-## 🧰 Starter kits
+| App | What it is | Maturity |
+|-----|-----------|----------|
+| Perplexica | self-hosted AI search engine | Active |
+| GPT Researcher | autonomous research reports from the web | Active |
 
-| Kit | For |
-|---|---|
-| `vercel/ai-chatbot` | Production-grade chat scaffold |
-| `langchain templates` | 40+ RAG variants |
-| `openai-cookbook` | Official patterns |
-| `anthropic-cookbook` | Claude-specific patterns |
+## Runtimes and servers
 
----
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
+| App | What it is |
+|-----|-----------|
+| Ollama | easiest local model runtime and API |
+| llama.cpp | the engine many apps build on |
+| vLLM | high-throughput GPU serving |
+| LocalAI | OpenAI-compatible local API for many model types |
 
-## License
+## Before you run anything
 
-MIT
+1. **Read what it connects to.** Many apps add telemetry, update checks or cloud fallbacks by default.
+2. **Run it in Docker or a separate user** if it executes code or touches your files.
+3. **Watch its network behavior** with [Wiretap](https://github.com/aixisstudio/Wiretap) the first time you launch a new app: which hosts, how often, how much data.
+4. **Pin versions.** Fast-moving projects break compatibility between releases.
+5. **Check the license** if you plan commercial use (see [open-source-ai-models](https://github.com/aixisstudio/open-source-ai-models)).
+
+## Contributing
+
+Add an app with: what it does in one sentence, stack, and an honest maturity note (last release date helps). No pure marketing wording.
+
+## Related from aiXis Studio
+
+[llm-api-examples](https://github.com/aixisstudio/llm-api-examples) | [awesome-ai-agents](https://github.com/aixisstudio/awesome-ai-agents) | [ai-automation-tools](https://github.com/aixisstudio/ai-automation-tools) | [llm-app-gallery](https://github.com/aixisstudio/llm-app-gallery) | [awesome-local-llm](https://github.com/aixisstudio/awesome-local-llm) | **[Wiretap](https://github.com/aixisstudio/Wiretap)** - see what your apps send to these APIs.
