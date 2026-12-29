@@ -50,6 +50,7 @@ How to read maturity: **Established** (large user base, regular releases), **Act
 |-----|-----------|----------|
 | Perplexica | self-hosted AI search engine | Active |
 | GPT Researcher | autonomous research reports from the web | Active |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Local-first Electron app that coordinates specialist agents to turn research into reports and editable slides. | Active (2026-11-26 release) |
 
 ## Runtimes and servers
 
