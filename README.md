@@ -43,6 +43,7 @@ How to read maturity: **Established** (large user base, regular releases), **Act
 | Aider | terminal pair programmer that edits your repo with git commits | Established |
 | Cline | autonomous coding agent in the editor | Active |
 | OpenHands | open agent platform for software tasks | Active |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Shared MCP chatrooms and `@mention` coordination across 15 coding-agent harnesses with an Electron + SQLite local mini-server (`127.0.0.1:8787`, Node.js 22.5+), TS/Python SDKs, and optional hosted gateway. | Active (Apache-2.0 / MIT, pushed 2027-01-01) |
 
 ## Search and research
 
